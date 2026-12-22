@@ -14,7 +14,7 @@ REST API for the Bhola District Dental Practitioners Association website.
 
 ## Built with
 
-Node.js, Express, MongoDB (Mongoose), JWT, Cloudinary and Nodemailer. Deployed on Vercel.
+Node.js, Express, MongoDB (Mongoose), JWT, Cloudinary and Nodemailer. Hosted on Render.
 
 ## Run locally
 
